@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Supabase Test</title>
+  </head>
+  <body>
+    <h1>Supabase Auth Demo</h1>
+    <h2>Sign Up</h2>
+
+    <input id="signupEmail" type="email" placeholder="Email" />
+    <input id="signupPassword" type="password" placeholder="Password" />
+
+    <button id="signupBtn">Sign Up</button>
+
+    <h2>Login</h2>
+
+    <input id="loginEmail" type="email" placeholder="Email" />
+    <input id="loginPassword" type="password" placeholder="Password" />
+    <button id="loginBtn">Login</button>
+    <h2>Dashboard</h2>
+    <p id="welcome"></p>
+    <button id="logoutBtn">Logout</button>
+
+    <h2>Tasks</h2>
+    <input id="taskTitle" type="text" placeholder="New task title" />
+    <button id="addTaskBtn">Add Task</button>
+    <ul id="taskList"></ul>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
